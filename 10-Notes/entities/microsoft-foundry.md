@@ -2,9 +2,10 @@
 title: Microsoft Foundry
 type: entity
 created: 2026-10-27
-updated: 2026-11-27
+updated: 2026-12-12
 tags: [microsoft-foundry, models, agents, ai-platform]
 sources:
+  - https://techcommunity.microsoft.com/blog/azureinfrastructureblog/fast-adoption-and-strong-performance-for-open-models-on-foundry-with-amd-instinc/4580807
   - https://news.microsoft.com/events/ignite/2026/book-of-news/
   - https://techcommunity.microsoft.com/blog/analyticsonazure/unlocking-data-value-with-fabric-and-microsoft-ai-agents-choose-deploy-optimise/4574895
   - https://learn.microsoft.com/en-us/fabric/data-science/data-agent-foundry-fabric-iq
@@ -35,6 +36,8 @@ and Claude resource-level cost allocation are separately announced as GA.
 Do not inherit one capability's release status or billing rules for another.
 
 ## Related Pages
+
+- [Open Models on MI300X](../../40-Resources/foundry-open-models-mi300x.md) - Dedicated serving selection; Microsoft-reported Signal65 results need workload validation and all-in cost comparison.
 
 - [Ignite Foundry announcements](../../40-Resources/ignite-2026/microsoft-foundry.md) - Source-heading inventory and unresolved optimizer GA versus reviewed-workflow preview scope.
 - [Microsoft IQ](microsoft-iq.md) - Context management and continuous improvement with specific integration/training boundaries.

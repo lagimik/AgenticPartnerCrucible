@@ -2,9 +2,10 @@
 title: Behavior-First Agentic Attack Detection
 type: concept
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-12
 tags: [security, behavioral-detection, agentic-ai, telemetry, attribution]
 sources:
+  - https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
   - raw/2026-11-27-artex-agentic-attack-defense/source.md
   - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
 status: active
@@ -28,9 +29,15 @@ Static user-agent matches and ordinary tools can help prioritize review, but the
 
 **Interpretation:** Improve resistance to indicator changes by retaining cross-stage evidence and analyst-reviewed verdicts. Speed and correlation are not exclusive fingerprints of AI: other frameworks and legitimate automation can look similar. This is a reusable investigation principle, not a validated detector, attribution method, or promise of complete coverage.
 
+The [Perception ARTEX simulations](../../40-Resources/perception-artex-threat-playbooks.md)
+reinforce the distinction between executable query proposals and validated
+detection: zero hits in a quiet demo tenant do not prove coverage. Exposure
+from configuration alone and assumed-compromise paths need separate verification.
+
 ## Related pages
 
 - [ARTEX](../entities/artex.md)
 - [ARTEX Agentic Attack Defense](../../40-Resources/artex-agentic-attack-defense.md)
+- [Perception ARTEX Threat Playbooks](../../40-Resources/perception-artex-threat-playbooks.md)
 - [AI Threat Landscape and Agent Security](ai-threat-landscape-mddr-2026.md)
 - [Project Perception Agentic Security Stack](../../40-Resources/project-perception-agentic-security-stack.md)

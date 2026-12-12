@@ -2,9 +2,10 @@
 title: ARTEX
 type: entity
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-12
 tags: [artex, agentic-ai, dual-use, threat-intelligence]
 sources:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
   - raw/2026-11-27-artex-agentic-attack-defense/source.md
   - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
 status: active
@@ -22,9 +23,15 @@ ARTEX is a dual-use AI-powered penetration-testing framework. [Microsoft Threat 
 
 All observations above are attributed to the report; no framework installation, execution, or independent attack investigation was performed.
 
+The [December defense update](../../40-Resources/artex-agentic-attack-defense.md#december-update-patching-is-not-recovery)
+distinguishes patching from evidence-preserving investigation, persistence
+removal and compromised-secret recovery. Threat-playbook demonstrations remain
+simulation evidence, not proof of protection in a customer tenant.
+
 ## Related pages
 
 - [ARTEX Agentic Attack Defense](../../40-Resources/artex-agentic-attack-defense.md) - Defensive priorities, telemetry prerequisites, and control limitations.
 - [Behavior-First Agentic Attack Detection](../concepts/behavior-first-agentic-attack-detection.md)
 - [AI Threat Landscape and Agent Security](../concepts/ai-threat-landscape-mddr-2026.md)
 - [Project Perception Agentic Security Stack](../../40-Resources/project-perception-agentic-security-stack.md) - Separate Microsoft defensive platform context.
+- [Perception ARTEX Threat Playbooks](../../40-Resources/perception-artex-threat-playbooks.md)

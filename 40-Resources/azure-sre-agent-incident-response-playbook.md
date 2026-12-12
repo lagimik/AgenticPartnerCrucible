@@ -2,7 +2,7 @@
 title: Azure SRE Agent Incident Response Playbook
 type: resource
 created: 2026-08-28
-updated: 2026-10-16
+updated: 2026-12-12
 tags:
   - azure
   - sre
@@ -10,6 +10,7 @@ tags:
   - agentic-operations
   - reliability
 sources:
+  - https://techcommunity.microsoft.com/blog/appsonazureblog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents-/4580940
   - https://techcommunity.microsoft.com/blog/microsoftmissioncriticalblog/your-on-call-rotation-has-a-new-member-10-production-incidents-end-to-end-with-a/4545187
   - raw/2026-08-28-github-open-issues-65-70/issues.md
 status: active
@@ -45,6 +46,8 @@ Azure SRE Agent blocks delete/remove operations and Azure Key Vault CLI commands
 Track time to acknowledge, time spent investigating, time to a supported root-cause hypothesis, remediation approval rate, recovery validation success, recurrence, and the cost of false or unnecessary actions.
 
 ## Related Pages
+
+- [Cross-Team A2A Preview](azure-sre-agent-cross-team-a2a.md) - Read-only questions and evidence-bearing ticket handoffs; lab evidence is not a production MTTR guarantee.
 
 - [Azure SRE Agent](../10-Notes/entities/azure-sre-agent.md)
 - [First Deployment and Workflow Adoption](./azure-sre-agent-first-deployment.md)

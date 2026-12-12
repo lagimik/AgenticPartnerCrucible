@@ -2,9 +2,10 @@
 title: GitHub
 type: entity
 created: 2026-11-14
-updated: 2026-11-27
+updated: 2026-12-12
 tags: [github, developer-platform, copilot]
 sources:
+  - https://github.com/microsoft/FreeHand
   - https://news.microsoft.com/events/ignite/2026/book-of-news/
   - https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/
   - https://github.com/aiappsgbb/agentic-loop/blob/123d5d2d303d64f3b6725416d290ee990f1bbeae/README.md
@@ -26,6 +27,8 @@ Agentic Loop repository uses GitHub Copilot in a Foundry delivery workflow;
 its readiness claims remain subject to workload-specific verification.
 
 ## Related
+
+- [FreeHand](freehand.md) - A separate Microsoft public research harness, not a GitHub Copilot release; alpha with no built-in sandbox or approval prompts.
 
 - [Ignite GitHub announcements](../../40-Resources/ignite-2026/github.md) - SDK 2.0 GA; introductory app/code-review mentions retain unspecified individual status.
 

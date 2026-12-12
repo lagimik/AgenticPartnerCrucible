@@ -2,7 +2,7 @@
 title: "Partner Crucible - Infrastructure Workloads"
 layout: "default"
 categories: "Infrastructure"
-updated: 2026-11-27
+updated: 2026-12-12
 ---
 
 # Azure Infrastructure Workloads
@@ -42,6 +42,8 @@ Source | Description | Notes
 
 Source | Description | Notes
 :----- | :---------- | :-----
+[Cross-Team Azure SRE Agent A2A](https://techcommunity.microsoft.com/blog/appsonazureblog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents-/4580940) | Rehearse read-only team-agent questions, evidence-bearing ticket handoffs, separately approved remediation and recovery verification. | Issue #168; A2A preview and lab example, not production MTTR evidence; preserve team visibility/RBAC and incident-system ownership
+[Azure from Sovereign Datacenters to Factory Floors](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) | Assess local AI/data/developer placement, supported disconnected transitions, industrial data integration and partner delivery readiness. | Issue #164; GA/preview/planned status varies; verify hardware, version and connectivity; operational systems retain safety control and sovereignty is not automatic compliance
 [Azure Local Deployment Readiness](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/azure-local-10-mistakes-that-can-derail-your-deployment-before-it-starts/4569922) | Turn ten field lessons into pre-procurement fit, hardware, landing-zone, DNS/IP, connectivity, update-readiness, and Day-2 acceptance workshops. | [Microsoft Community Hub](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/azure-local-10-mistakes-that-can-derail-your-deployment-before-it-starts/4569922); November 3, updated November 10, 2026; validate current support and pricing; post-deployment networking changes retain release-specific preview limits
 [Azure Local Running-Cluster Review](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/azure-local-10-anti-patterns-that-quietly-break-a-running-cluster/4577143) | Assess workload RTO/RPO, independent recovery dependencies, storage headroom, policy ownership, representative rehearsals, and user-flow evidence during servicing. | [Microsoft Community Hub](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/azure-local-10-anti-patterns-that-quietly-break-a-running-cluster/4577143); November 26, 2026; connected multi-node examples; separate S2D from SAN checks; no blanket security disablement or cross-cluster live-migration assumption
 [Cloud Infrastructure Partner Playbook](https://assetsprod.microsoft.com/en-ca/fy24-cloud-infrastructure-partner-playbook.pdf) | Describes Microsoft GTM Strategy, Solution Plays, Partner Priorities, and Key Resources| Partner FY24

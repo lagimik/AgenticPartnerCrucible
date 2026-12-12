@@ -2,7 +2,7 @@
 title: Agentic Cloud Operations
 type: concept
 created: 2026-08-02
-updated: 2026-10-16
+updated: 2026-12-12
 tags:
   - ai-operations
   - observability
@@ -10,6 +10,7 @@ tags:
   - agentic-ai
   - sre
 sources:
+  - https://techcommunity.microsoft.com/blog/appsonazureblog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents-/4580940
   - raw/2026-08-02-azure-copilot-observability-agent/source.md
   - raw/2026-08-21-github-open-issues-55-63/issues.md
   - raw/2026-09-12-azure-copilot-troubleshooting-agent/source.md
@@ -61,6 +62,8 @@ combining authority, and review exported configuration and learned state before
 versioning or reuse.
 
 ## Related pages
+
+- [Cross-Team A2A](../../40-Resources/azure-sre-agent-cross-team-a2a.md) - Preview read-only collaboration preserves team boundaries, incident ownership and separate human-approved remediation.
 
 - [Azure SRE Agent](../entities/azure-sre-agent.md)
 - [First Deployment and Workflow Adoption](../../40-Resources/azure-sre-agent-first-deployment.md)

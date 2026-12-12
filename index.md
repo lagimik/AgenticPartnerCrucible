@@ -4,11 +4,21 @@ Start here when querying the vault. Drill into the most relevant map, resource, 
 
 ## Maps of Content
 
+- [December 2026 Open-Issue Sources](40-Resources/moc-open-issues-december-2026.md) - 15 issues, 14 preserved sources, linked knowledge and six public curation destinations; ARTEX duplicate merged, Alberta and diffusion report retained as limited-review pointers.
+
 - [Microsoft Ignite 2026 Book of News](40-Resources/moc-ignite-2026-book-of-news.md) - Eight source-led topic areas, 23 category headings and 59 announcement summaries; capability-specific release labels and evidence reconciliation.
 
 - [Microsoft Fabric AI Skills](40-Resources/moc-microsoft-fabric-ai-skills.md) - Microsoft Fabric AI skills, plugin bundles, agents, and operating patterns.
 
 ## Resources
+
+- [Azure Durable Task AI SDK Integration](40-Resources/azure-durable-task-ai-sdk.md) - Public-preview durable tools, approval persistence and reconnection; [side-effect recovery](10-Notes/concepts/durable-agent-side-effects.md) is not exactly-once.
+- [Perception Operating Guide](40-Resources/microsoft-perception-operating-guide.md) and [ARTEX Threat Playbooks](40-Resources/perception-artex-threat-playbooks.md) - Readiness, reviewed detections and verified outcomes; simulation evidence remains qualified.
+- [Azure SRE Agent Cross-Team A2A](40-Resources/azure-sre-agent-cross-team-a2a.md) - Read-only preview collaboration with separate incident and remediation ownership.
+- [Dynamics 365 December Business Processes](40-Resources/dynamics-365-agentic-processes-december-2026.md) - Business-core governance and capability-specific preview/migration scope.
+- [Connected Azure Modernization](40-Resources/azure-connected-modernization-ignite-2026.md) and [Operational Database Recognition](40-Resources/microsoft-operational-databases-recognition-2026.md) - Estate-to-code delivery and workload-specific data-platform selection.
+- [Foundry Open Models on MI300X](40-Resources/foundry-open-models-mi300x.md) and [FreeHand Harness](40-Resources/freehand-agent-harness.md) - Benchmark-to-workload validation; FreeHand is alpha with no built-in sandbox.
+- [Global AI Diffusion Report](40-Resources/global-ai-diffusion-report.md) and [Alberta Velocity Whitepapers](40-Resources/alberta-velocity-whitepapers.md) - Draft public pointers; substantive report/paper findings unverified.
 
 - [CAF Architecture and Governance for AI](40-Resources/caf-ai-architecture-governance.md) - Extend the existing landing-zone baseline; distinguish deployment policy from runtime control and validate regional recovery.
 - [Fabric Data Agents - Platform Selection and Governed Delivery](40-Resources/fabric-data-agents-platform-selection.md) - Choose guide with current identity, source, preview, output-fidelity, and compliance qualifications.

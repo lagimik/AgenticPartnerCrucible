@@ -2,9 +2,11 @@
 title: ARTEX Agentic Attack Defense
 type: resource
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-12
 tags: [artex, threat-intelligence, agentic-ai, defender-xdr, sentinel, entra, security]
 sources:
+  - raw/2026-12-12-artex-beyond-patching/source.md
+  - https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
   - raw/2026-11-27-artex-agentic-attack-defense/source.md
   - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
   - https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity
@@ -55,10 +57,28 @@ The reported user agents `artex-enrich/*` and `norma/*` are supporting leads onl
 
 Microsoft's incident timings, traffic volumes, deception tests, and product detection claims are contextual examples, not customer guarantees. No customer evidence was queried and no policy, hunt, testing framework, secret, or response action was executed. The source capture omits offensive procedures and query code; use the original public report for current reference material.
 
+## December update: Patching is not recovery
+
+The [December 11 follow-up](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
+adds active ASP.NET/IIS exploitation context. Patching addresses vulnerable entry
+points but does not remove access already established by an attacker. Preserve
+evidence when compromise is suspected, investigate persistence, and replace
+potentially compromised machine keys and application secrets as part of recovery.
+WAF and AMSI protections supplement patches, rather than replace them.
+
+Perception threat-led workflows can produce exposure assessments, detection
+proposals and ranked fixes. The [simulation review](perception-artex-threat-playbooks.md)
+and [operating guide](microsoft-perception-operating-guide.md) preserve the human
+review and evidence boundaries. The follow-up's mislabeled operations-guide link
+points to an IIS/WAF article; use the separately reviewed operations article.
+Issues #165 and #172 supplied the same follow-up and share one capture.
+
 ## Related pages
 
 - [ARTEX](../10-Notes/entities/artex.md)
 - [Behavior-First Agentic Attack Detection](../10-Notes/concepts/behavior-first-agentic-attack-detection.md)
 - [AI Threat Landscape and Agent Security](../10-Notes/concepts/ai-threat-landscape-mddr-2026.md)
 - [Project Perception Agentic Security Stack](project-perception-agentic-security-stack.md)
+- [Perception ARTEX Threat Playbooks](perception-artex-threat-playbooks.md)
+- [Perception Operating Guide](microsoft-perception-operating-guide.md)
 - [Security Workloads](../100-Crucible/SecuritySolutionArea.md)

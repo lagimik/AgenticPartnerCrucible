@@ -2,7 +2,7 @@
 title: Project Perception Agentic Security Stack
 type: resource
 created: 2026-08-01
-updated: 2026-11-27
+updated: 2026-12-12
 tags:
   - security
   - agentic-security
@@ -10,6 +10,10 @@ tags:
   - ai-security
   - mdash
 sources:
+  - raw/2026-12-12-perception-operations/source.md
+  - raw/2026-12-12-perception-artex-playbooks/source.md
+  - https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424
+  - https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
   - https://news.microsoft.com/events/ignite/2026/book-of-news/
   - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
   - raw/2026-11-27-artex-agentic-attack-defense/source.md
@@ -74,6 +78,17 @@ The historical source title and earlier summaries remain for provenance.
 GA of the core does not establish tenant enablement, telemetry completeness,
 testing permission or blanket protection.
 
+## December operational evidence
+
+The [operating guide summary](microsoft-perception-operating-guide.md) adds
+readiness, named review/approval owners, sampled verdicts, detection engineering
+and verified-outcome measures. The [ARTEX playbook demonstration](perception-artex-threat-playbooks.md)
+uses simulation tenants: exposure candidates and quiet-data query results are
+not verified vulnerabilities or production detection coverage.
+
+These sources make adoption more concrete without changing the capability-
+specific GA/preview boundaries above or granting unrestricted action authority.
+
 ## Partner relevance
 
 - Sharpens the partner narrative for AI defending against AI.
@@ -83,6 +98,9 @@ testing permission or blanket protection.
 ## Related pages
 
 - [ARTEX Agentic Attack Defense](artex-agentic-attack-defense.md)
+- [Microsoft Perception](../10-Notes/entities/microsoft-perception.md)
+- [Perception Operating Guide](microsoft-perception-operating-guide.md)
+- [Perception ARTEX Threat Playbooks](perception-artex-threat-playbooks.md)
 - [Behavior-First Agentic Attack Detection](../10-Notes/concepts/behavior-first-agentic-attack-detection.md)
 - [SAFE Agent Controls](safe-agent-controls-foundry.md)
 - [Deployment-Context AI Risk](../10-Notes/concepts/deployment-context-ai-risk.md)

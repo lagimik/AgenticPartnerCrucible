@@ -2,7 +2,7 @@
 title: "Partner Crucible - Data & AI Workloads"
 layout: "default"
 categories: "Data and AI"
-updated: 2026-11-27
+updated: 2026-12-12
 ---
 
 # Data and AI
@@ -17,6 +17,9 @@ To contribute to the PartnerCrucible, see [Contributor's Guide](ContributorsGuid
 
 Source | Description | Notes
 :----- | :-----  | :-----
+[Foundry Open Models on AMD MI300X](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/fast-adoption-and-strong-performance-for-open-models-on-foundry-with-amd-instinc/4580807) | Compare dedicated managed open-model serving with serverless and expert-operated fleets using representative context, concurrency, latency and total cost. | Issue #166; Microsoft summary of Signal65, underlying report unreviewed; GPU-time test rates and capacity thresholds are not production quotes or guarantees
+[Microsoft Operational Database Recognition](https://techcommunity.microsoft.com/blog/azuredatablog/microsoft-named-a-leader-in-2026-gartner-magic-quadrant%E2%84%A2-report-and-idc-marketsc/4573340) | Microsoft-reported Gartner/IDC recognition frames workload-specific selection across SQL Hyperscale, HorizonDB and Cosmos DB with supported analytics/AI integration. | Issue #160; vendor summary, underlying reports unreviewed; analyst opinion is not endorsement or customer-fit proof
+[Global AI Diffusion Report](https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-diffusion-report/) | Public research-discovery pointer on global AI adoption and the digital divide. | Issue #163; limited metadata review only; retrieved metadata identifies 2026 Q2, not a new December report; statistics, rankings and methodology unverified
 [2025:The year the Frontier Firm is born](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born) |  The data and insights point to the emergence of an entirely new organization, a Frontier Firm that looks markedly different from those we know today. Structured around on-demand intelligence and powered by “hybrid” teams of  humans + agents, these companies scale rapidly, operate with agility, and generate value faster. | Microsoft Work Trend Index
 [AI Strategy Roadmap](https://marketingassets.microsoft.com/gdc/gdc9wYvCw/original) | The key to a successful AI transformation is AI readiness—or your organization's ability to effectively integrate AI within business operations and workflows. This readiness is shaped by five essential drivers: business strategy, technology and data strategy, AI strategy and experience, organization and culture, and AI governance| Microsoft
 [AI Decision Brief](https://marketingassets.microsoft.com/gdc/gdcGlz47m/original) |  In The AI Decision Brief, our goal is to share insights to help navigate the AI platform shift and show how generative AI is impacting businesses today. We also highlight what’s on the horizon and share key strategies you can implement to maximize your opportunities in embracing these powerful new tools—while avoiding the pitfalls that could limit your success.| Microsoft

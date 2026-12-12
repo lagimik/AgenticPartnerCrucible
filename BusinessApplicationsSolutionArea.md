@@ -2,7 +2,7 @@
 title: "Partner Crucible - Business Applications Workloads"
 layout: "default"
 categories: "Business Applications"
-updated: 2026-11-21
+updated: 2026-12-12
 ---
 
 # Business Applications Workloads
@@ -44,6 +44,7 @@ Source | Description | Notes
 
 Source | Description | Notes
 :----- | :-----  | :-----
+[Dynamics 365: Next Wave of Agentic Processes](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/) | Scope governed sales, service, finance and operations workflows with business records, human approval and validated legacy migration. | Issue #170; ERP Copilot/Rental Management and discussed agents public preview; Contact Center Intelligence and Salesforce Activate GA; SAP ECC Activate private preview; Agent 365 Business Analytics Frontier preview; customer results are not guarantees
 [FY26 Cloud Workloads Partner Playbooks](https://partner.microsoft.com/en-us/asset/collection/fy26-cloud-solution-area-partner-playbooks#/) | Explore how to drive revenue growth and profitability by delivering AI-powered services and solutions—supported by our end-to-end engagement model and aligned to our updated, streamlined Workloads. Partner playbooks for AI Business Solutions, Cloud and AI Platforms, and Security help you build your practice and tap into investments with Solution Plays and GTM strategies. | Microsoft Partner
 [Microsoft Dynamics 365 Partner portal](https://dynamicspartners.transform.microsoft.com)|Partner *Transform Portal* for Business Apps|Accessible based on Microsoft AI Cloud Partner Program membership and competencies or solution partner standing | Transform
 [Pre-Commit Business Applications Partner Activities](https://dynamicspartners.transform.microsoft.com/download/protected?assetname=protectedassets/FY24%20Pre-Commit%20Bus%20Apps%20Partner%20Activities%20Program%20Guide%20and%20Overview.pptx&download=1&protected=1) | Detailed program guide and overview of Partner-led Business Applications incentives program| Transform FY24

@@ -17,6 +17,7 @@ Source | Description | Notes
 ## Digital Government
 Source | Description | Notes
 :----- | :---------- | :-----
+[Alberta Velocity Whitepapers](https://thevelocitywhitepapers.com/en/) | Public landing-page pointer describing Government of Alberta AI-enabled technical-estate transformation. | Issue #158; underlying interactive papers not reviewed; architecture, security controls, timelines and measured outcomes unverified; not compliance or delivery evidence
 [Can we quantify the economic benefits of digital government?](https://www.linkedin.com/pulse/can-we-quantify-economic-benefits-digital-government-olivia-neal/?trackingId=bCBEEZN6RcGyHGdb7GyaJw%3D%3D) | Consolidated the list of the resources that this community have provided | 2021
 
 

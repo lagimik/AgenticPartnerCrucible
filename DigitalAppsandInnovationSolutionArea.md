@@ -2,7 +2,7 @@
 title: "Partner Crucible - Data & AI Workloads - Azure OpenAI"
 layout: "default"
 categories: "Digital and App Innovation"
-updated: 2026-11-27
+updated: 2026-12-12
 ---
 
 # Digital Apps and Innovation
@@ -41,6 +41,9 @@ Source | Description | Notes
 
 Source | Description | Notes
 :----- | :---------- | :----
+[Azure Durable Task for the AI SDK](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107) | Pilot durable TypeScript/JavaScript agents with bounded tool retries, persisted approvals and reconnectable chat. | Issue #171; package public preview; persist shared approval/conversation state, make external effects idempotent and budget hosting costs; browser disconnect is not cancellation
+[Connected Azure Modernization](https://techcommunity.microsoft.com/blog/partnernews/partner-blog--modernization-accelerated-what-microsoft-ignite-2026-means-for-you/4580767) | Connect estate assessment, target design, database migration and developer-validated code transformation through Azure Catalyst and HorizonDB. | Issue #167; Catalyst and HorizonDB capabilities have distinct GA/preview scopes; cited customer results are not Catalyst guarantees
+[FreeHand Agent Harness](https://github.com/microsoft/FreeHand) | Explore minimal-harness design with model-managed context and representative, safely isolated correctness/cost evaluations. | Issue #161; MIT-licensed alpha, not GitHub Copilot; no built-in sandbox or approval prompts; macOS/Linux/WSL2, native Windows forthcoming; maintainer benchmarks not independently reproduced
 [Digital and App Innovation Playbook](https://assetsprod.microsoft.com/en-ca/fy24-azure-digital-and-app-innovation-partner-playbook.pdf) | Strategy, Solution Plays, and Key Resources | Partners FY24
 [Microsoft Assessments](https://learn.microsoft.com/en-us/assessments/) | Microsoft Assessments help customers work through a scenario of questions and recommendations that result in a curated guidance report that is actionable and informative. Assessments take time, but is time well-spent. | Microsoft Learn
 

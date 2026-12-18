@@ -12,6 +12,7 @@ Start here when querying the vault. Drill into the most relevant map, resource, 
 
 ## Resources
 
+- [Frontier Transformation for Chief People Officers](40-Resources/frontier-transformation-chief-people-officers.md) - Preserved 37-page Microsoft guide with page-cited HR transformation, governance, and measurement; [human-AI work redesign](10-Notes/concepts/human-ai-work-redesign.md) makes released-capacity decisions explicit.
 - [Azure Durable Task AI SDK Integration](40-Resources/azure-durable-task-ai-sdk.md) - Public-preview durable tools, approval persistence and reconnection; [side-effect recovery](10-Notes/concepts/durable-agent-side-effects.md) is not exactly-once.
 - [Perception Operating Guide](40-Resources/microsoft-perception-operating-guide.md) and [ARTEX Threat Playbooks](40-Resources/perception-artex-threat-playbooks.md) - Readiness, reviewed detections and verified outcomes; simulation evidence remains qualified.
 - [Azure SRE Agent Cross-Team A2A](40-Resources/azure-sre-agent-cross-team-a2a.md) - Read-only preview collaboration with separate incident and remediation ownership.

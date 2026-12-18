@@ -2,7 +2,7 @@
 title: Industry Frontier Transformation Resources
 type: resource
 created: 2026-08-28
-updated: 2026-08-28
+updated: 2026-12-18
 tags:
   - industry
   - frontier-transformation
@@ -28,6 +28,7 @@ The public landing page exposes limited descriptive content and may require Part
 
 ## Related Pages
 
+- [Frontier Transformation for Chief People Officers](frontier-transformation-chief-people-officers.md) - Separately reviewed public PDF focused on HR leadership, work redesign, and workforce intelligence; not evidence that the partner collection contains this asset.
 - [Industry General](../100-Crucible/IndustryGeneral.md)
 - [Data and AI](../100-Crucible/DataAISolutionArea.md)
 - [Practice Building](../100-Crucible/PracticeBuilding.md)

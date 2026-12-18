@@ -2,7 +2,7 @@
 title: Microsoft
 type: entity
 created: 2026-07-10
-updated: 2026-11-28
+updated: 2026-12-18
 tags:
   - organization
   - software
@@ -11,6 +11,7 @@ sources:
   - raw/2026-07-10-ingestlinks/023-github-com-microsoft-skills-for-fabric/content.html
   - https://www.microsoft.com/en-us/security/blog/2026/10/16/managing-open-weight-model-risk-in-enterprise-deployments/
   - https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/
+  - https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/dau/fy27/bade-frontier-transformation-for-chro.pdf
 status: active
 ---
 
@@ -20,6 +21,7 @@ Microsoft publishes the `microsoft/skills-for-fabric` repository. Its preserved 
 
 ## Related Pages
 
+- [Frontier Transformation for Chief People Officers](../../40-Resources/frontier-transformation-chief-people-officers.md) - Microsoft-authored HR operating-model guidance with work redesign, readiness, governance, and workforce intelligence.
 - [ARTEX Agentic Attack Defense](../../40-Resources/artex-agentic-attack-defense.md) - Microsoft Threat Intelligence research on abuse of a non-Microsoft framework.
 - [Azure Local](azure-local.md) - Hybrid platform deployment and operating-model source guidance.
 - [Dynamics 365](dynamics-365.md) - Product- and service-centric ERP source context.
